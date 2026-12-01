@@ -1,13 +1,13 @@
 # 💬 Mensajero LAN
 
-![Descripción de la imagen](img/gui.png)
-
 ![Versión 0.9 Beta](https://img.shields.io/badge/Versi%C3%B3n-0.9_Beta-38BDF8?style=flat-square)
 ![.NET 8.0](https://img.shields.io/badge/.NET-8.0-512BD4?style=flat-square&logo=.net&logoColor=white)
 ![Windows 10/11](https://img.shields.io/badge/Plataforma-Windows_10_%2F_11-0078D4?style=flat-square&logo=windows&logoColor=white)
 ![Seguridad E2EE](https://img.shields.io/badge/Seguridad-E2EE_%2B_AES--256--GCM-red?style=flat-square)
 
 **Mensajero LAN** es una aplicación de mensajería instantánea para **red local (LAN)** que funciona **100% sin Internet y sin servidores centrales** (*Serverless P2P*). Ideal para oficinas, laboratorios, clínicas, colegios y redes aisladas que requieren comunicación rápida y privada.
+
+![Descripción de la imagen](img/gui.png)
 
 ---
 
