@@ -163,4 +163,3 @@ El software se entrega **"tal cual"**, sin garantía de ningún tipo.
 | **💙 PayPal** | [Apoyar el proyecto (Donaciones)](https://www.paypal.com/paypalme/JorgeTene) |
 
 ---
-*Mensajero LAN v0.9 Beta • Desarrollado en C# y .NET 8 por **RuHor Ru**, con la ayuda de un asistente de programación con IA.*
