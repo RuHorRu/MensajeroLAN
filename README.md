@@ -69,11 +69,12 @@
 
 **Requisitos:** Windows 10/11 (64 bits). Es portable: no requiere instalación ni servidores.
 
-1. Ve a la sección [**Releases**](https://github.com/RuHorRu/MensajeroLAN/releases/latest) y descarga `MensajeroLAN.UI.exe` (o el `.zip`, si lo descomprimes primero).
-2. Copia el ejecutable a **cada PC** de la red donde quieras usar el chat y ábrelo.
-3. Si aparece el **Firewall de Windows**, permite el acceso en **redes privadas**.
-4. Si aparece **SmartScreen**, pulsa **Más información → Ejecutar de todas formas** (la aplicación no está firmada con un certificado de pago).
-5. Elige tu nombre de usuario y, si quieres, crea un PIN.
+1. [.NET 8.0 SDK](https://dotnet.microsoft.com/download/dotnet/8.0).
+2. Ve a la sección [**Releases**](https://github.com/RuHorRu/MensajeroLAN/releases/latest) y descarga `MensajeroLAN.UI.exe` (o el `.zip`, si lo descomprimes primero).
+3. Copia el ejecutable a **cada PC** de la red donde quieras usar el chat y ábrelo.
+4. Si aparece el **Firewall de Windows**, permite el acceso en **redes privadas**.
+5. Si aparece **SmartScreen**, pulsa **Más información → Ejecutar de todas formas** (la aplicación no está firmada con un certificado de pago).
+6. Elige tu nombre de usuario y, si quieres, crea un PIN.
 
 ### ✅ Verifica la integridad del archivo (opcional)
 Cada release incluye el hash **SHA-256** del ejecutable. Para comprobarlo en PowerShell:
