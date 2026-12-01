@@ -1,0 +1,19 @@
+Mensajero LAN - Licencia de Uso (Freeware)
+Copyright (c) 2026 RuSoft Solutions. Todos los derechos reservados.
+
+Se concede permiso para usar este software de forma gratuita, tanto
+para uso personal como dentro de organizaciones, bajo estas condiciones:
+
+1. NO se permite modificar, descompilar, desensamblar ni realizar
+   ingeniería inversa del software.
+2. NO se permite vender, alquilar ni redistribuir el software, ni
+   incluirlo en otros productos, sin autorización escrita del autor.
+3. Se permite compartir el enlace oficial de descarga del repositorio.
+4. El software se entrega "TAL CUAL", sin garantía de ningún tipo,
+   expresa o implícita. El autor no será responsable de daños,
+   pérdida de datos o perjuicios derivados de su uso.
+5. La pérdida del Código de Recuperación o de la clave de acceso
+   puede implicar la pérdida de acceso a los datos cifrados;
+   es responsabilidad del usuario conservarlos.
+
+Contacto: h0ruh3ruisu@gmail.com
